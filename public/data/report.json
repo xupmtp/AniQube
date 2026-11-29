@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T02:36:55.082Z",
- "units": 289,
+ "generatedAt": "2026-11-29T01:18:41.157Z",
+ "units": 3342,
  "unmatched": [
   {
    "id": "PLP4U4b__C5Jg",
@@ -35,7 +35,7 @@
   {
    "id": "PLciCwZp6ms38",
    "title": "《混在末日，独自成仙》A New Way for Sanctification | 腾讯视频 - 动漫",
-   "eps": 3
+   "eps": 5
   },
   {
    "id": "PLSxp4284QcPU",
@@ -202,7 +202,7 @@
  ],
  "similar": {
   "fromAniList": 564,
-  "works": 688
+  "works": 689
  },
  "desc": {
   "muse": {
@@ -210,7 +210,7 @@
    "en": 9
   },
   "anione": {
-   "zh": 251,
+   "zh": 252,
    "en": 0
   },
   "tencent": {
@@ -239,8 +239,8 @@
   "劇場版 魔法少女小圓〈瓦爾普吉斯的迴天〉"
  ],
  "counts": {
-  "works": 688,
-  "seasons": 2560,
+  "works": 689,
+  "seasons": 2562,
   "unmatched": 10,
   "guessed": 1,
   "fuzzy": 7,
