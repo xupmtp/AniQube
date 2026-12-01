@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T01:54:45.854Z",
- "units": 284,
+ "generatedAt": "2026-12-01T09:22:52.962Z",
+ "units": 346,
  "unmatched": [
   {
    "id": "PLP4U4b__C5Jg",
@@ -33,6 +33,11 @@
    "eps": 12
   },
   {
+   "id": "PLDc6vafuJZgA",
+   "title": "《傲风》Allure of the Warring Goddess | 腾讯视频 - 动漫",
+   "eps": 1
+  },
+  {
    "id": "PLciCwZp6ms38",
    "title": "《混在末日，独自成仙》A New Way for Sanctification | 腾讯视频 - 动漫",
    "eps": 5
@@ -53,19 +58,9 @@
    "eps": 1
   }
  ],
- "guessed": [
-  {
-   "id": "PLxOs22nkVmnJ_dgTuecVIaIYW2iXOOiML",
-   "title": "【Members Premiere 会员抢先看】《灵剑尊》Spirit Sword Sovereign | 楚行云万仞归元，初生之虎无惧天下挑战 | 腾讯视频 - 动漫",
-   "anilistId": 107882,
-   "how": "first"
-  }
- ],
+ "guessed": [],
  "dropped": [],
- "redundant": [
-  "v-tTkdVFQswbU",
-  "v-sqAxw2jU3Bo"
- ],
+ "redundant": [],
  "fuzzy": [
   [
    "小書痴的下剋上:為了成為圖書管理員不擇手段!",
@@ -104,10 +99,16 @@
    "members": 13
   },
   {
+   "id": "7aec9ae5a7",
+   "title": "傲風",
+   "playable": 1,
+   "members": 6
+  },
+  {
    "id": "842fb45ee9",
    "title": "大理寺日誌",
    "playable": 1,
-   "members": 15
+   "members": 16
   },
   {
    "id": "c0b658325f",
@@ -131,7 +132,7 @@
    "id": "7e37d9e878",
    "title": "萬古神帝",
    "playable": 1,
-   "members": 41
+   "members": 43
   },
   {
    "id": "bbd4464603",
@@ -240,9 +241,9 @@
  ],
  "counts": {
   "works": 689,
-  "seasons": 2562,
-  "unmatched": 10,
-  "guessed": 1,
+  "seasons": 2563,
+  "unmatched": 11,
+  "guessed": 0,
   "fuzzy": 7,
   "moved": 78
  }
