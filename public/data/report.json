@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T09:22:52.962Z",
- "units": 346,
+ "generatedAt": "2026-12-02T16:02:10.630Z",
+ "units": 277,
  "unmatched": [
   {
    "id": "PLP4U4b__C5Jg",
@@ -21,6 +21,11 @@
    "id": "PLLfBXJp-FjH8",
    "title": "💘《澈底對你成癮》(繁中字幕)【Ani-One】| 2026年7月新番",
    "eps": 12
+  },
+  {
+   "id": "PLC18xlbCdwtQSl_ucLwx_HB4oOrJDplmF@DZV8xR0Eq0Y",
+   "title": "魔法騎士雷阿斯",
+   "eps": 1
   },
   {
    "id": "PLC18xlbCdwtSWZhRQyBIPvDFVYtYd02Ci",
@@ -102,7 +107,7 @@
    "id": "7aec9ae5a7",
    "title": "傲風",
    "playable": 1,
-   "members": 6
+   "members": 7
   },
   {
    "id": "842fb45ee9",
@@ -114,7 +119,7 @@
    "id": "c0b658325f",
    "title": "大夏守墓人",
    "playable": 1,
-   "members": 21
+   "members": 22
   },
   {
    "id": "57c34111b1",
@@ -138,7 +143,7 @@
    "id": "bbd4464603",
    "title": "顧長歌：我！天命大反派",
    "playable": 1,
-   "members": 44
+   "members": 46
   },
   {
    "id": "816f63498f",
@@ -241,8 +246,8 @@
  ],
  "counts": {
   "works": 689,
-  "seasons": 2563,
-  "unmatched": 11,
+  "seasons": 2565,
+  "unmatched": 12,
   "guessed": 0,
   "fuzzy": 7,
   "moved": 78
