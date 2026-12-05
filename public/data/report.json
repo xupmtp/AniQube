@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T20:32:24.258Z",
- "units": 302,
+ "generatedAt": "2026-12-05T02:24:45.394Z",
+ "units": 303,
  "unmatched": [
   {
    "id": "PLP4U4b__C5Jg",
@@ -40,6 +40,11 @@
   {
    "id": "PLDc6vafuJZgA",
    "title": "《傲风》Allure of the Warring Goddess | 腾讯视频 - 动漫",
+   "eps": 1
+  },
+  {
+   "id": "PLWo5tZgomLXA",
+   "title": "《天启之门》The Portal of Awakening｜腾讯视频 - 动漫",
    "eps": 1
   },
   {
@@ -107,7 +112,13 @@
    "id": "7aec9ae5a7",
    "title": "傲風",
    "playable": 1,
-   "members": 8
+   "members": 10
+  },
+  {
+   "id": "5b25e412cc",
+   "title": "天啟之門",
+   "playable": 1,
+   "members": 14
   },
   {
    "id": "842fb45ee9",
@@ -131,13 +142,13 @@
    "id": "ad6f4f6fe8",
    "title": "死靈法師！我即是天災",
    "playable": 1,
-   "members": 41
+   "members": 43
   },
   {
    "id": "7e37d9e878",
    "title": "萬古神帝",
    "playable": 1,
-   "members": 43
+   "members": 44
   },
   {
    "id": "bbd4464603",
@@ -207,7 +218,7 @@
   }
  ],
  "similar": {
-  "fromAniList": 565,
+  "fromAniList": 566,
   "works": 689
  },
  "desc": {
@@ -246,8 +257,8 @@
  ],
  "counts": {
   "works": 689,
-  "seasons": 2565,
-  "unmatched": 12,
+  "seasons": 2567,
+  "unmatched": 13,
   "guessed": 0,
   "fuzzy": 7,
   "moved": 78
