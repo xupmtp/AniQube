@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T02:24:45.394Z",
- "units": 303,
+ "generatedAt": "2026-12-06T01:44:13.605Z",
+ "units": 3357,
  "unmatched": [
   {
    "id": "PLP4U4b__C5Jg",
@@ -30,7 +30,7 @@
   {
    "id": "PLC18xlbCdwtSWZhRQyBIPvDFVYtYd02Ci",
    "title": "✨《閃爍的青春》(繁中字幕)【Ani-One】",
-   "eps": 11
+   "eps": 12
   },
   {
    "id": "PLC18xlbCdwtQNUGYfTq8Dlz_1KYYEGBri",
@@ -40,7 +40,7 @@
   {
    "id": "PLDc6vafuJZgA",
    "title": "《傲风》Allure of the Warring Goddess | 腾讯视频 - 动漫",
-   "eps": 1
+   "eps": 2
   },
   {
    "id": "PLWo5tZgomLXA",
@@ -50,7 +50,7 @@
   {
    "id": "PLciCwZp6ms38",
    "title": "《混在末日，独自成仙》A New Way for Sanctification | 腾讯视频 - 动漫",
-   "eps": 5
+   "eps": 7
   },
   {
    "id": "PLSxp4284QcPU",
@@ -68,7 +68,14 @@
    "eps": 1
   }
  ],
- "guessed": [],
+ "guessed": [
+  {
+   "id": "PLYia1n00vhjk",
+   "title": "夏目友人帳 第二季｜Muse木棉花 動畫 線上看",
+   "anilistId": 21710,
+   "how": "season"
+  }
+ ],
  "dropped": [],
  "redundant": [],
  "fuzzy": [
@@ -111,8 +118,8 @@
   {
    "id": "7aec9ae5a7",
    "title": "傲風",
-   "playable": 1,
-   "members": 10
+   "playable": 2,
+   "members": 9
   },
   {
    "id": "5b25e412cc",
@@ -257,9 +264,9 @@
  ],
  "counts": {
   "works": 689,
-  "seasons": 2567,
+  "seasons": 2574,
   "unmatched": 13,
-  "guessed": 0,
+  "guessed": 1,
   "fuzzy": 7,
   "moved": 78
  }
