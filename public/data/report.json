@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T04:40:52.334Z",
- "units": 272,
+ "generatedAt": "2026-12-10T08:48:47.939Z",
+ "units": 301,
  "unmatched": [
   {
    "id": "PLP4U4b__C5Jg",
@@ -120,13 +120,13 @@
    "id": "c0b658325f",
    "title": "大夏守墓人",
    "playable": 1,
-   "members": 24
+   "members": 25
   },
   {
    "id": "57c34111b1",
    "title": "靈境行者",
    "playable": 1,
-   "members": 15
+   "members": 16
   },
   {
    "id": "ad6f4f6fe8",
@@ -247,7 +247,7 @@
  ],
  "counts": {
   "works": 689,
-  "seasons": 2576,
+  "seasons": 2575,
   "unmatched": 11,
   "guessed": 0,
   "fuzzy": 7,
