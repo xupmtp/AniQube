@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T10:07:24.905Z",
- "units": 274,
+ "generatedAt": "2026-12-12T10:30:57.965Z",
+ "units": 267,
  "unmatched": [
   {
    "id": "PLP4U4b__C5Jg",
@@ -58,7 +58,14 @@
    "eps": 1
   }
  ],
- "guessed": [],
+ "guessed": [
+  {
+   "id": "PLG373n3W-VTI",
+   "title": "🚮《Gachiakuta》(繁中字幕)【Ani-One】",
+   "anilistId": 178025,
+   "how": "first"
+  }
+ ],
  "dropped": [],
  "redundant": [],
  "fuzzy": [
@@ -247,9 +254,9 @@
  ],
  "counts": {
   "works": 689,
-  "seasons": 2576,
+  "seasons": 2579,
   "unmatched": 11,
-  "guessed": 0,
+  "guessed": 1,
   "fuzzy": 7,
   "moved": 78
  }
