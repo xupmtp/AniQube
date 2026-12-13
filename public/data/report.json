@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T10:30:57.965Z",
- "units": 267,
+ "generatedAt": "2026-12-13T08:34:43.472Z",
+ "units": 3368,
  "unmatched": [
   {
    "id": "PLP4U4b__C5Jg",
@@ -40,7 +40,7 @@
   {
    "id": "PLciCwZp6ms38",
    "title": "《混在末日，独自成仙》A New Way for Sanctification | 腾讯视频 - 动漫",
-   "eps": 7
+   "eps": 9
   },
   {
    "id": "PLSxp4284QcPU",
@@ -55,6 +55,11 @@
   {
    "id": "PLGmjIOE0c5Fo",
    "title": "《顾长歌：我！天命大反派》The Heavenly Fate Villain | 腾讯视频 - 动漫",
+   "eps": 1
+  },
+  {
+   "id": "v-4Cos6WnUkEM",
+   "title": "🔮全集无删减 | 《全职法师特别篇---神秘委托》Versatile Mage SP | 阅文动漫 | 官方Official【会员专享热门动画剧集抢先看】",
    "eps": 1
   }
  ],
@@ -108,8 +113,8 @@
   {
    "id": "7aec9ae5a7",
    "title": "傲風",
-   "playable": 2,
-   "members": 13
+   "playable": 3,
+   "members": 12
   },
   {
    "id": "5b25e412cc",
@@ -216,7 +221,7 @@
  ],
  "similar": {
   "fromAniList": 566,
-  "works": 689
+  "works": 690
  },
  "desc": {
   "muse": {
@@ -237,7 +242,7 @@
   },
   "yuewen": {
    "zh": 30,
-   "en": 0
+   "en": 1
   }
  },
  "descEn": [
@@ -245,6 +250,7 @@
   "鍵等",
   "在下“英臺”",
   "間諜教室",
+  "全集無刪減",
   "巨人族的新娘",
   "我們的雨色協議",
   "不幸職業其實是最強的",
@@ -253,9 +259,9 @@
   "劇場版 魔法少女小圓〈瓦爾普吉斯的迴天〉"
  ],
  "counts": {
-  "works": 689,
-  "seasons": 2579,
-  "unmatched": 11,
+  "works": 690,
+  "seasons": 2581,
+  "unmatched": 12,
   "guessed": 1,
   "fuzzy": 7,
   "moved": 78
