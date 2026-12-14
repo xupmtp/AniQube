@@ -1,12 +1,7 @@
 {
- "generatedAt": "2026-12-13T08:34:43.472Z",
- "units": 3368,
+ "generatedAt": "2026-12-14T08:58:53.254Z",
+ "units": 309,
  "unmatched": [
-  {
-   "id": "PLP4U4b__C5Jg",
-   "title": "暗部共生少女",
-   "eps": 8
-  },
   {
    "id": "PL12UaAf_xzfpJ5cZMFVbaX8sczJfumXTd",
    "title": "《人中之龍 Powered by 日本統一》｜Muse木棉花 動畫 線上看",
@@ -56,21 +51,9 @@
    "id": "PLGmjIOE0c5Fo",
    "title": "《顾长歌：我！天命大反派》The Heavenly Fate Villain | 腾讯视频 - 动漫",
    "eps": 1
-  },
-  {
-   "id": "v-4Cos6WnUkEM",
-   "title": "🔮全集无删减 | 《全职法师特别篇---神秘委托》Versatile Mage SP | 阅文动漫 | 官方Official【会员专享热门动画剧集抢先看】",
-   "eps": 1
   }
  ],
- "guessed": [
-  {
-   "id": "PLG373n3W-VTI",
-   "title": "🚮《Gachiakuta》(繁中字幕)【Ani-One】",
-   "anilistId": 178025,
-   "how": "first"
-  }
- ],
+ "guessed": [],
  "dropped": [],
  "redundant": [],
  "fuzzy": [
@@ -120,7 +103,7 @@
    "id": "5b25e412cc",
    "title": "天啟之門",
    "playable": 1,
-   "members": 17
+   "members": 18
   },
   {
    "id": "842fb45ee9",
@@ -221,7 +204,7 @@
  ],
  "similar": {
   "fromAniList": 566,
-  "works": 690
+  "works": 689
  },
  "desc": {
   "muse": {
@@ -242,7 +225,7 @@
   },
   "yuewen": {
    "zh": 30,
-   "en": 1
+   "en": 0
   }
  },
  "descEn": [
@@ -250,7 +233,6 @@
   "鍵等",
   "在下“英臺”",
   "間諜教室",
-  "全集無刪減",
   "巨人族的新娘",
   "我們的雨色協議",
   "不幸職業其實是最強的",
@@ -259,11 +241,11 @@
   "劇場版 魔法少女小圓〈瓦爾普吉斯的迴天〉"
  ],
  "counts": {
-  "works": 690,
+  "works": 689,
   "seasons": 2581,
-  "unmatched": 12,
-  "guessed": 1,
+  "unmatched": 10,
+  "guessed": 0,
   "fuzzy": 7,
-  "moved": 78
+  "moved": 79
  }
 }
