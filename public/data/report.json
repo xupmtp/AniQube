@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-14T08:58:53.254Z",
- "units": 309,
+ "generatedAt": "2026-12-15T14:58:25.212Z",
+ "units": 297,
  "unmatched": [
   {
    "id": "PL12UaAf_xzfpJ5cZMFVbaX8sczJfumXTd",
@@ -103,7 +103,7 @@
    "id": "5b25e412cc",
    "title": "天啟之門",
    "playable": 1,
-   "members": 18
+   "members": 19
   },
   {
    "id": "842fb45ee9",
@@ -133,7 +133,7 @@
    "id": "7e37d9e878",
    "title": "萬古神帝",
    "playable": 1,
-   "members": 46
+   "members": 48
   },
   {
    "id": "bbd4464603",
@@ -203,12 +203,12 @@
   }
  ],
  "similar": {
-  "fromAniList": 566,
-  "works": 689
+  "fromAniList": 567,
+  "works": 690
  },
  "desc": {
   "muse": {
-   "zh": 291,
+   "zh": 292,
    "en": 9
   },
   "anione": {
@@ -241,8 +241,8 @@
   "劇場版 魔法少女小圓〈瓦爾普吉斯的迴天〉"
  ],
  "counts": {
-  "works": 689,
-  "seasons": 2581,
+  "works": 690,
+  "seasons": 2585,
   "unmatched": 10,
   "guessed": 0,
   "fuzzy": 7,
