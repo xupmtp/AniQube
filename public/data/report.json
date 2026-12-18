@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T23:30:52.572Z",
- "units": 271,
+ "generatedAt": "2026-12-18T23:32:42.069Z",
+ "units": 320,
  "unmatched": [
   {
    "id": "PL12UaAf_xzfpJ5cZMFVbaX8sczJfumXTd",
@@ -127,7 +127,7 @@
    "id": "ad6f4f6fe8",
    "title": "死靈法師！我即是天災",
    "playable": 1,
-   "members": 46
+   "members": 48
   },
   {
    "id": "7e37d9e878",
@@ -242,7 +242,7 @@
  ],
  "counts": {
   "works": 690,
-  "seasons": 2586,
+  "seasons": 2587,
   "unmatched": 10,
   "guessed": 0,
   "fuzzy": 7,
