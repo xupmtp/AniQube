@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18T23:32:42.069Z",
- "units": 320,
+ "generatedAt": "2026-12-19T23:07:20.070Z",
+ "units": 3376,
  "unmatched": [
   {
    "id": "PL12UaAf_xzfpJ5cZMFVbaX8sczJfumXTd",
@@ -35,7 +35,7 @@
   {
    "id": "PLciCwZp6ms38",
    "title": "《混在末日，独自成仙》A New Way for Sanctification | 腾讯视频 - 动漫",
-   "eps": 9
+   "eps": 11
   },
   {
    "id": "PLSxp4284QcPU",
@@ -96,8 +96,8 @@
   {
    "id": "7aec9ae5a7",
    "title": "傲風",
-   "playable": 3,
-   "members": 12
+   "playable": 4,
+   "members": 11
   },
   {
    "id": "5b25e412cc",
@@ -203,12 +203,12 @@
   }
  ],
  "similar": {
-  "fromAniList": 567,
-  "works": 690
+  "fromAniList": 565,
+  "works": 688
  },
  "desc": {
   "muse": {
-   "zh": 292,
+   "zh": 290,
    "en": 9
   },
   "anione": {
@@ -241,8 +241,8 @@
   "劇場版 魔法少女小圓〈瓦爾普吉斯的迴天〉"
  ],
  "counts": {
-  "works": 690,
-  "seasons": 2587,
+  "works": 688,
+  "seasons": 2590,
   "unmatched": 10,
   "guessed": 0,
   "fuzzy": 7,
