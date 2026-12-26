@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-25T23:51:37.225Z",
- "units": 239,
+ "generatedAt": "2026-12-26T23:37:46.282Z",
+ "units": 3383,
  "unmatched": [
   {
    "id": "PL12UaAf_xzfpJ5cZMFVbaX8sczJfumXTd",
@@ -11,6 +11,11 @@
    "id": "PL12UaAf_xzfrEPTVwQ6InmGa0XwVs5D3O",
    "title": "叫我，對大哥(Web版)｜Muse木棉花 動畫 線上看",
    "eps": 5
+  },
+  {
+   "id": "PL12UaAf_xzfoTgp8RxRN87552Xqsl13DX@0g86EGJ8shI",
+   "title": "【國語】入間同學入魔了 S3 ！",
+   "eps": 3
   },
   {
    "id": "PLLfBXJp-FjH8",
@@ -35,7 +40,7 @@
   {
    "id": "PLciCwZp6ms38",
    "title": "《混在末日，独自成仙》A New Way for Sanctification | 腾讯视频 - 动漫",
-   "eps": 11
+   "eps": 13
   },
   {
    "id": "PLSxp4284QcPU",
@@ -92,12 +97,6 @@
    "title": "鏈鋸人",
    "playable": 3,
    "members": 13
-  },
-  {
-   "id": "7aec9ae5a7",
-   "title": "傲風",
-   "playable": 4,
-   "members": 11
   },
   {
    "id": "5b25e412cc",
@@ -204,7 +203,7 @@
  ],
  "similar": {
   "fromAniList": 565,
-  "works": 688
+  "works": 689
  },
  "desc": {
   "muse": {
@@ -216,7 +215,7 @@
    "en": 0
   },
   "tencent": {
-   "zh": 81,
+   "zh": 82,
    "en": 1
   },
   "mighty": {
@@ -241,9 +240,9 @@
   "劇場版 魔法少女小圓〈瓦爾普吉斯的迴天〉"
  ],
  "counts": {
-  "works": 688,
-  "seasons": 2595,
-  "unmatched": 10,
+  "works": 689,
+  "seasons": 2598,
+  "unmatched": 11,
   "guessed": 0,
   "fuzzy": 7,
   "moved": 79
