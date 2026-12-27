@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-26T23:37:46.282Z",
- "units": 3383,
+ "generatedAt": "2026-12-27T23:41:06.576Z",
+ "units": 255,
  "unmatched": [
   {
    "id": "PL12UaAf_xzfpJ5cZMFVbaX8sczJfumXTd",
@@ -11,16 +11,6 @@
    "id": "PL12UaAf_xzfrEPTVwQ6InmGa0XwVs5D3O",
    "title": "叫我，對大哥(Web版)｜Muse木棉花 動畫 線上看",
    "eps": 5
-  },
-  {
-   "id": "PL12UaAf_xzfoTgp8RxRN87552Xqsl13DX@0g86EGJ8shI",
-   "title": "【國語】入間同學入魔了 S3 ！",
-   "eps": 3
-  },
-  {
-   "id": "PLLfBXJp-FjH8",
-   "title": "💘《澈底對你成癮》(繁中字幕)【Ani-One】| 2026年7月新番",
-   "eps": 12
   },
   {
    "id": "PLC18xlbCdwtSWZhRQyBIPvDFVYtYd02Ci",
@@ -242,7 +232,7 @@
  "counts": {
   "works": 689,
   "seasons": 2598,
-  "unmatched": 11,
+  "unmatched": 9,
   "guessed": 0,
   "fuzzy": 7,
   "moved": 79
