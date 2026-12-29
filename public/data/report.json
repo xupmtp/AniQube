@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-27T23:41:06.576Z",
- "units": 255,
+ "generatedAt": "2026-12-29T02:54:04.644Z",
+ "units": 302,
  "unmatched": [
   {
    "id": "PL12UaAf_xzfpJ5cZMFVbaX8sczJfumXTd",
@@ -11,6 +11,11 @@
    "id": "PL12UaAf_xzfrEPTVwQ6InmGa0XwVs5D3O",
    "title": "叫我，對大哥(Web版)｜Muse木棉花 動畫 線上看",
    "eps": 5
+  },
+  {
+   "id": "PLDQ6xU2gF79o",
+   "title": "貓與龍【Ani-One】",
+   "eps": 12
   },
   {
    "id": "PLC18xlbCdwtSWZhRQyBIPvDFVYtYd02Ci",
@@ -92,7 +97,7 @@
    "id": "5b25e412cc",
    "title": "天啟之門",
    "playable": 1,
-   "members": 24
+   "members": 26
   },
   {
    "id": "842fb45ee9",
@@ -193,11 +198,11 @@
  ],
  "similar": {
   "fromAniList": 565,
-  "works": 689
+  "works": 690
  },
  "desc": {
   "muse": {
-   "zh": 290,
+   "zh": 291,
    "en": 9
   },
   "anione": {
@@ -230,9 +235,9 @@
   "劇場版 魔法少女小圓〈瓦爾普吉斯的迴天〉"
  ],
  "counts": {
-  "works": 689,
-  "seasons": 2598,
-  "unmatched": 9,
+  "works": 690,
+  "seasons": 2601,
+  "unmatched": 10,
   "guessed": 0,
   "fuzzy": 7,
   "moved": 79
